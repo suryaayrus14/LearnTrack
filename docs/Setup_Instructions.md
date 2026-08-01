@@ -5,11 +5,17 @@ java 21.0.7 LTS
 
 ## Hello World Program
 
-After Installing Java,We can create a simple hello world program to test if the installation was successful. Follow the steps below:
-1.Open your IDE and create new java project.
-2.Select **Java** as the programming language.
-2.Create a new Java class file and name it "HelloWorld.java".
-3.Copy and paste the following code into the HelloWorld.java file:
+After installing Java, you can create a simple **Hello World** program to verify that the installation was successful.
+
+### Steps
+
+1. Open your IDE and create a new Java project.
+
+2. Select **Java** as the programming language.
+
+3. Create a new Java class named `HelloWorld.java`.
+
+4. Copy and paste the following code into the `HelloWorld.java` file:
 
 ```java
 public class HelloWorld {
@@ -18,7 +24,14 @@ public class HelloWorld {
     }
 }
 ```
-4.Save the file and run the program. You should see "Hello, World!" printed in the console.
+
+5. Save the file and run the program.
+
+6. If the installation was successful, you should see the following output in the console:
+
+```text
+Hello, World!
+```
 
 # ScreenShot of successful Helloworld program.
 
